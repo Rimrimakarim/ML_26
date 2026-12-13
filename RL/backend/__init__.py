@@ -1,0 +1,1 @@
+"""Private, authoritative Splendor rooms."""

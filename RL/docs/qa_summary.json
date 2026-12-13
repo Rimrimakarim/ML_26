@@ -1,0 +1,39 @@
+{
+  "test_cases": 134,
+  "test_failures": 0,
+  "study_runs": {
+    "controlled_100k_3seeds": 12,
+    "population_100k_seed45": 1,
+    "ablation_mixed_100k_seed45": 1,
+    "ablation_no_opponents_100k_seed45": 1,
+    "ablation_potential_100k_seed45": 1,
+    "ablation_sparse_100k_seed45": 1
+  },
+  "tournament_combinations": 48,
+  "tournament_games": 48000,
+  "strategy_probes": 40,
+  "browser_modes": {
+    "2": {
+      "status": "passed",
+      "one_ai": true,
+      "turns": 62,
+      "interaction": "direct bank-token/card/deck choices, preview, explicit confirmation"
+    },
+    "3": {
+      "status": "passed",
+      "one_ai": true,
+      "turns": 81,
+      "interaction": "direct bank-token/card/deck choices, preview, explicit confirmation"
+    },
+    "4": {
+      "status": "passed",
+      "one_ai": true,
+      "turns": 100,
+      "interaction": "direct bank-token/card/deck choices, preview, explicit confirmation"
+    }
+  },
+  "original_four_player_observation_matches_historical_replay": true,
+  "serving_policy_weights_match_final_validation_selected_policy": true,
+  "direct_board_interaction_checks": 9,
+  "human_study": "deferred by user; no synthetic human evidence"
+}

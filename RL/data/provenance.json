@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-12-03",
+  "card_crosscheck": "90 of 90 numerical definitions match",
+  "sources": [
+    {
+      "file": "cards.json",
+      "url": "https://raw.githubusercontent.com/inhabae/Splendor-Ref/main/cards.json",
+      "sha256": "23cd7b9672cb63ab91b02e56076e1e0e01afe69880ecc1e47b09773cefb8e49c"
+    },
+    {
+      "file": "nobles.json",
+      "url": "https://raw.githubusercontent.com/inhabae/Splendor-Ref/main/nobles.json",
+      "sha256": "1f45d60e0da8dbdb53e27151b2e7897e49d229eabc21fe5fa72f88827cf1f558"
+    },
+    {
+      "file": "verified_cards.csv",
+      "url": "https://raw.githubusercontent.com/anicolao/splendor/main/data/verified_card_properties.csv",
+      "sha256": "3e7025f64c7788a8021688099048aa4d21198a28286f3b227aa16fc805057f5b"
+    }
+  ]
+}

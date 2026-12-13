@@ -1,0 +1,536 @@
+{
+  "controlled": {
+    "status": "complete",
+    "runs": [
+      {
+        "model": "ddqn",
+        "seed": "42",
+        "episodes": "2261",
+        "decisions": 100031,
+        "optimizer_steps": 24508,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.0045,
+        "unique_win_rate": "0.004",
+        "mean_rank": "3.476",
+        "mean_score": "3.582",
+        "mean_score_gap": "-12.806",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.703526649976993"
+      },
+      {
+        "model": "ddqn-per",
+        "seed": "42",
+        "episodes": "2197",
+        "decisions": 100041,
+        "optimizer_steps": 24511,
+        "best_validation_fractional_win_rate": "0.03",
+        "games": "1000",
+        "fractional_win_rate": 0.015,
+        "unique_win_rate": "0.015",
+        "mean_rank": "3.234",
+        "mean_score": "5.428",
+        "mean_score_gap": "-10.92",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.472774500167361"
+      },
+      {
+        "model": "ddqn-nstep",
+        "seed": "42",
+        "episodes": "1720",
+        "decisions": 100017,
+        "optimizer_steps": 24504,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.007,
+        "unique_win_rate": "0.007",
+        "mean_rank": "3.538",
+        "mean_score": "3.085",
+        "mean_score_gap": "-13.247",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.5358762009564089"
+      },
+      {
+        "model": "ddqn-per-nstep",
+        "seed": "42",
+        "episodes": "1704",
+        "decisions": 100001,
+        "optimizer_steps": 24500,
+        "best_validation_fractional_win_rate": "0.0",
+        "games": "1000",
+        "fractional_win_rate": 0.005,
+        "unique_win_rate": "0.005",
+        "mean_rank": "3.5015",
+        "mean_score": "3.14",
+        "mean_score_gap": "-13.112",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.5604243496236447"
+      },
+      {
+        "model": "ddqn",
+        "seed": "43",
+        "episodes": "2201",
+        "decisions": 100004,
+        "optimizer_steps": 24502,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.004,
+        "unique_win_rate": "0.004",
+        "mean_rank": "3.4545",
+        "mean_score": "3.847",
+        "mean_score_gap": "-12.523",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.6260270502025355"
+      },
+      {
+        "model": "ddqn-per",
+        "seed": "43",
+        "episodes": "2255",
+        "decisions": 100033,
+        "optimizer_steps": 24509,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.02,
+        "unique_win_rate": "0.02",
+        "mean_rank": "3.2595",
+        "mean_score": "5.513",
+        "mean_score_gap": "-10.817",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "1.001277499653952"
+      },
+      {
+        "model": "ddqn-nstep",
+        "seed": "43",
+        "episodes": "1713",
+        "decisions": 100006,
+        "optimizer_steps": 24501,
+        "best_validation_fractional_win_rate": "0.0",
+        "games": "1000",
+        "fractional_win_rate": 0.004,
+        "unique_win_rate": "0.004",
+        "mean_rank": "3.5085",
+        "mean_score": "3.168",
+        "mean_score_gap": "-13.211",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.6755762510692875"
+      },
+      {
+        "model": "ddqn-per-nstep",
+        "seed": "43",
+        "episodes": "1720",
+        "decisions": 100027,
+        "optimizer_steps": 24506,
+        "best_validation_fractional_win_rate": "0.0",
+        "games": "1000",
+        "fractional_win_rate": 0.002,
+        "unique_win_rate": "0.002",
+        "mean_rank": "3.516",
+        "mean_score": "3.405",
+        "mean_score_gap": "-13.017",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.7674507999581691"
+      },
+      {
+        "model": "ddqn",
+        "seed": "44",
+        "episodes": "2175",
+        "decisions": 100011,
+        "optimizer_steps": 24503,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.021,
+        "unique_win_rate": "0.021",
+        "mean_rank": "3.1475",
+        "mean_score": "5.855",
+        "mean_score_gap": "-10.616",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.8014933999220374"
+      },
+      {
+        "model": "ddqn-per",
+        "seed": "44",
+        "episodes": "2141",
+        "decisions": 100028,
+        "optimizer_steps": 24508,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.016,
+        "unique_win_rate": "0.016",
+        "mean_rank": "3.251",
+        "mean_score": "5.48",
+        "mean_score_gap": "-10.819",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.815329251327057"
+      },
+      {
+        "model": "ddqn-nstep",
+        "seed": "44",
+        "episodes": "1703",
+        "decisions": 100064,
+        "optimizer_steps": 24516,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.002,
+        "unique_win_rate": "0.002",
+        "mean_rank": "3.67",
+        "mean_score": "2.155",
+        "mean_score_gap": "-14.144",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.559766350124846"
+      },
+      {
+        "model": "ddqn-per-nstep",
+        "seed": "44",
+        "episodes": "1698",
+        "decisions": 100020,
+        "optimizer_steps": 24505,
+        "best_validation_fractional_win_rate": "0.0",
+        "games": "1000",
+        "fractional_win_rate": 0.002,
+        "unique_win_rate": "0.002",
+        "mean_rank": "3.56",
+        "mean_score": "2.852",
+        "mean_score_gap": "-13.551",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.5555955010095204"
+      }
+    ],
+    "models": {
+      "ddqn": {
+        "training_seeds": 3,
+        "mean_fractional_win_rate": 0.009833333333333335,
+        "ci95_hierarchical_bootstrap": [
+          0.0026666666666666666,
+          0.021
+        ],
+        "seed_rates": {
+          "42": 0.0045,
+          "43": 0.004,
+          "44": 0.021
+        },
+        "actual_decisions": [
+          100031,
+          100004,
+          100011
+        ],
+        "optimizer_steps": [
+          24508,
+          24502,
+          24503
+        ]
+      },
+      "ddqn-per": {
+        "training_seeds": 3,
+        "mean_fractional_win_rate": 0.017,
+        "ci95_hierarchical_bootstrap": [
+          0.011000000000000001,
+          0.02334166666666662
+        ],
+        "seed_rates": {
+          "42": 0.015,
+          "43": 0.02,
+          "44": 0.016
+        },
+        "actual_decisions": [
+          100041,
+          100033,
+          100028
+        ],
+        "optimizer_steps": [
+          24511,
+          24509,
+          24508
+        ]
+      },
+      "ddqn-nstep": {
+        "training_seeds": 3,
+        "mean_fractional_win_rate": 0.004333333333333333,
+        "ci95_hierarchical_bootstrap": [
+          0.0016666666666666668,
+          0.008333333333333333
+        ],
+        "seed_rates": {
+          "42": 0.007,
+          "43": 0.004,
+          "44": 0.002
+        },
+        "actual_decisions": [
+          100017,
+          100006,
+          100064
+        ],
+        "optimizer_steps": [
+          24504,
+          24501,
+          24516
+        ]
+      },
+      "ddqn-per-nstep": {
+        "training_seeds": 3,
+        "mean_fractional_win_rate": 0.0030000000000000005,
+        "ci95_hierarchical_bootstrap": [
+          0.001,
+          0.006000000000000001
+        ],
+        "seed_rates": {
+          "42": 0.005,
+          "43": 0.002,
+          "44": 0.002
+        },
+        "actual_decisions": [
+          100001,
+          100027,
+          100020
+        ],
+        "optimizer_steps": [
+          24500,
+          24506,
+          24505
+        ]
+      }
+    },
+    "paired_contrasts": {
+      "PER at n=1": {
+        "training_seed_pairs": 3,
+        "left": "ddqn-per",
+        "right": "ddqn",
+        "fractional_win_difference": 0.0071666666666666675,
+        "ci95_hierarchical_paired": [
+          -0.004341666666666666,
+          0.017666666666666667
+        ]
+      },
+      "n-step with uniform replay": {
+        "training_seed_pairs": 3,
+        "left": "ddqn-nstep",
+        "right": "ddqn",
+        "fractional_win_difference": -0.0055000000000000005,
+        "ci95_hierarchical_paired": [
+          -0.01734166666666667,
+          0.0033333333333333327
+        ]
+      },
+      "PER at n=3": {
+        "training_seed_pairs": 3,
+        "left": "ddqn-per-nstep",
+        "right": "ddqn-nstep",
+        "fractional_win_difference": -0.0013333333333333333,
+        "ci95_hierarchical_paired": [
+          -0.004666666666666667,
+          0.002
+        ]
+      },
+      "n-step with PER": {
+        "training_seed_pairs": 3,
+        "left": "ddqn-per-nstep",
+        "right": "ddqn-per",
+        "fractional_win_difference": -0.013999999999999999,
+        "ci95_hierarchical_paired": [
+          -0.02033333333333333,
+          -0.008
+        ]
+      },
+      "Combined vs M1": {
+        "training_seed_pairs": 3,
+        "left": "ddqn-per-nstep",
+        "right": "ddqn",
+        "fractional_win_difference": -0.006833333333333334,
+        "ci95_hierarchical_paired": [
+          -0.018666666666666668,
+          0.0011666666666666665
+        ]
+      }
+    }
+  },
+  "original_5k": {
+    "status": "complete",
+    "runs": [
+      {
+        "model": "ddqn",
+        "seed": "42",
+        "episodes": "5000",
+        "decisions": 287797,
+        "optimizer_steps": 71450,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.0045,
+        "unique_win_rate": "0.004",
+        "mean_rank": "3.476",
+        "mean_score": "3.582",
+        "mean_score_gap": "-12.806",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.13504739972631793"
+      },
+      {
+        "model": "ddqn-per",
+        "seed": "42",
+        "episodes": "5000",
+        "decisions": 294373,
+        "optimizer_steps": 73094,
+        "best_validation_fractional_win_rate": "0.03",
+        "games": "1000",
+        "fractional_win_rate": 0.015,
+        "unique_win_rate": "0.015",
+        "mean_rank": "3.234",
+        "mean_score": "5.428",
+        "mean_score_gap": "-10.92",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.1398043496919854"
+      },
+      {
+        "model": "ddqn-nstep",
+        "seed": "42",
+        "episodes": "5000",
+        "decisions": 310122,
+        "optimizer_steps": 77030,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.007,
+        "unique_win_rate": "0.007",
+        "mean_rank": "3.538",
+        "mean_score": "3.085",
+        "mean_score_gap": "-13.247",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.13395860005402938"
+      },
+      {
+        "model": "ddqn-per-nstep",
+        "seed": "42",
+        "episodes": "5000",
+        "decisions": 319752,
+        "optimizer_steps": 79438,
+        "best_validation_fractional_win_rate": "0.01",
+        "games": "1000",
+        "fractional_win_rate": 0.02,
+        "unique_win_rate": "0.02",
+        "mean_rank": "3.251",
+        "mean_score": "4.946",
+        "mean_score_gap": "-11.343",
+        "truncation_rate": "0.0",
+        "inference_ms_p95": "0.13625360006699339"
+      }
+    ],
+    "models": {
+      "ddqn": {
+        "training_seeds": 1,
+        "mean_fractional_win_rate": 0.0045,
+        "ci95_hierarchical_bootstrap": [
+          0.001,
+          0.0095
+        ],
+        "seed_rates": {
+          "42": 0.0045
+        },
+        "actual_decisions": [
+          287797
+        ],
+        "optimizer_steps": [
+          71450
+        ]
+      },
+      "ddqn-per": {
+        "training_seeds": 1,
+        "mean_fractional_win_rate": 0.015,
+        "ci95_hierarchical_bootstrap": [
+          0.007,
+          0.024
+        ],
+        "seed_rates": {
+          "42": 0.015
+        },
+        "actual_decisions": [
+          294373
+        ],
+        "optimizer_steps": [
+          73094
+        ]
+      },
+      "ddqn-nstep": {
+        "training_seeds": 1,
+        "mean_fractional_win_rate": 0.007,
+        "ci95_hierarchical_bootstrap": [
+          0.002,
+          0.014
+        ],
+        "seed_rates": {
+          "42": 0.007
+        },
+        "actual_decisions": [
+          310122
+        ],
+        "optimizer_steps": [
+          77030
+        ]
+      },
+      "ddqn-per-nstep": {
+        "training_seeds": 1,
+        "mean_fractional_win_rate": 0.02,
+        "ci95_hierarchical_bootstrap": [
+          0.01,
+          0.032
+        ],
+        "seed_rates": {
+          "42": 0.02
+        },
+        "actual_decisions": [
+          319752
+        ],
+        "optimizer_steps": [
+          79438
+        ]
+      }
+    },
+    "paired_contrasts": {
+      "PER at n=1": {
+        "training_seed_pairs": 1,
+        "left": "ddqn-per",
+        "right": "ddqn",
+        "fractional_win_difference": 0.0105,
+        "ci95_hierarchical_paired": [
+          0.0035,
+          0.0185
+        ]
+      },
+      "n-step with uniform replay": {
+        "training_seed_pairs": 1,
+        "left": "ddqn-nstep",
+        "right": "ddqn",
+        "fractional_win_difference": 0.0025,
+        "ci95_hierarchical_paired": [
+          -0.002,
+          0.007
+        ]
+      },
+      "PER at n=3": {
+        "training_seed_pairs": 1,
+        "left": "ddqn-per-nstep",
+        "right": "ddqn-nstep",
+        "fractional_win_difference": 0.013,
+        "ci95_hierarchical_paired": [
+          0.005,
+          0.022
+        ]
+      },
+      "n-step with PER": {
+        "training_seed_pairs": 1,
+        "left": "ddqn-per-nstep",
+        "right": "ddqn-per",
+        "fractional_win_difference": 0.005,
+        "ci95_hierarchical_paired": [
+          -0.003,
+          0.014
+        ]
+      },
+      "Combined vs M1": {
+        "training_seed_pairs": 1,
+        "left": "ddqn-per-nstep",
+        "right": "ddqn",
+        "fractional_win_difference": 0.0155,
+        "ci95_hierarchical_paired": [
+          0.007,
+          0.0265
+        ]
+      }
+    }
+  }
+}

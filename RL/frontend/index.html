@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Splendor RL Arena</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/board.css"><script src="/interaction.js" defer></script><script src="/board.js" defer></script></head>
+<body>
+<header><a class="wordmark" href="/">SPLENDOR <span>RL ARENA</span></a><span id="connection" role="status">Ruang privat · 2–4 pemain · 1 AI</span></header>
+<main>
+  <section id="welcome" class="welcome">
+    <p class="eyebrow">EKONOMI. STRATEGI. PERSAINGAN.</p><h1>Bangun kekayaan.<br>Rebut kemenangan.</h1>
+    <p>Kumpulkan permata, bangun diskon permanen, dan raih 15 prestise. Main sendiri melawan satu AI, atau ajak hingga dua teman ke meja yang sama.</p>
+    <div class="entry"><div><label for="player-count">Jumlah pemain (AI sudah termasuk)</label><select id="player-count"><option value="2">2 pemain · kamu + 1 AI</option><option value="3">3 pemain · 2 manusia + 1 AI</option><option value="4">4 pemain · 3 manusia + 1 AI</option></select><p id="setup-hint" class="muted">4 token per warna · 5 emas · 3 bangsawan</p><button id="create">Buat ruang privat</button></div><form id="join-form"><label for="room-code">Punya kode ruang?</label><div class="inline"><input id="room-code" placeholder="Kode 8 karakter" minlength="8" maxlength="8" required autocomplete="off" pattern="[a-fA-F0-9]{8}"><button class="secondary">Gabung</button></div></form></div>
+    <p class="muted">Jalankan pada jaringan yang sama. Identitas AI dan hasil pertandingan ditampilkan terbuka.</p>
+  </section>
+  <section id="arena" hidden>
+    <div class="room-heading"><div><p class="eyebrow">RUANG PRIVAT</p><h1 id="room-title"></h1></div><div class="room-tools"><button id="copy" class="secondary">Salin kode</button><button id="leave" class="secondary">Keluar</button></div></div>
+    <p id="model-info" class="muted"></p>
+    <section id="lobby" class="panel"><h2>Persiapkan meja</h2><p id="lobby-hint"></p><div id="seats" class="seats"></div><label for="experience">Pengalaman Splendor</label><select id="experience"><option value="unspecified">Tidak ingin menyebutkan</option><option value="new">Baru pertama kali</option><option value="casual">Sesekali bermain</option><option value="experienced">Berpengalaman</option></select><label class="consent"><input type="checkbox" id="consent"> Saya setuju aksi, hasil, dan kategori pengalaman dicatat secara anonim untuk evaluasi. Satu lawan adalah AI.</label><div class="inline"><button id="ready">Saya siap</button><button id="start" class="secondary">Mulai pertandingan</button></div></section>
+    <section id="table" hidden>
+      <div id="turn-banner" class="turn-banner" role="status"></div><div id="result" class="panel" hidden></div>
+      <div class="table-layout"><div class="board">
+        <section class="panel bank-panel"><h2>Bank permata <span>Klik warna yang ingin kamu ambil</span></h2><div id="bank" class="token-bank"></div></section>
+        <section class="panel wallet-panel"><div class="wallet-heading"><h2>Permatamu <span id="wallet-total"></span></h2><span id="own-score"></span></div><p id="wallet-hint" class="muted"></p><div id="own-gems" class="token-wallet"></div><div id="own-bonuses" class="bonus-row"></div></section>
+        <section><h2>Pelindung bangsawan <span>Klik untuk melihat syarat bonus</span></h2><div id="nobles" class="nobles"></div></section>
+        <section><h2>Pasar kartu <span>Klik kartu untuk membeli atau mencadangkan</span></h2><div id="market"></div></section>
+        <section class="panel own"><h2>Cadanganmu <span>Klik kartu untuk membelinya</span></h2><div id="reserves" class="reserves"></div></section>
+      </div><aside><section class="panel"><h2>Pemain</h2><div id="players"></div></section><section class="panel"><h2>Catatan meja</h2><ol id="log" class="log"></ol></section></aside></div>
+      <section id="turn-controls" class="turn-controls" aria-label="Pilihan giliran" hidden><div class="draft-details"><p id="draft-title"></p><div id="draft-items" class="draft-items"></div><p id="draft-hint" class="muted" aria-live="polite"></p></div><div class="draft-buttons"><button id="clear-draft" class="secondary">Batal pilih</button><button id="confirm-turn" disabled>Konfirmasi pilihan</button></div></section>
+    </section>
+    <details class="panel rules"><summary>Cara bermain</summary><p>Dalam giliranmu, ambil tiga permata berbeda, ambil dua warna sama jika bank memiliki minimal empat, beli kartu, atau cadangkan kartu (maksimal tiga) untuk mendapat emas jika tersedia. Jika total permata melebihi sepuluh, kembalikan sampai sepuluh.</p><p>Bonus kartu mengurangi biaya pembelian berikutnya. Emas menutup kekurangan pembayaran. Penuhi syarat bonus bangsawan untuk mendapat tiga prestise. Saat ada pemain meraih 15 prestise, ronde diselesaikan agar semua mendapat jumlah giliran yang sama. Skor tertinggi menang; seri dipecahkan oleh jumlah kartu terbeli paling sedikit.</p><p>Pembayaran otomatis memakai bonus, permata warna, lalu emas. Permainan dijeda jika pemain terputus. Pertandingan dibatasi 100 ronde dan batas tersebut tidak dihitung sebagai kemenangan.</p></details>
+  </section>
+  <p id="error" role="alert" hidden></p>
+</main><footer>Private research arena · Original geometric placeholders · Tidak berafiliasi dengan penerbit Splendor</footer>
+<dialog id="card-dialog" aria-labelledby="detail-title"><button id="close-detail" class="secondary dialog-close" aria-label="Tutup detail">Tutup</button><p id="detail-kind" class="eyebrow"></p><h2 id="detail-title"></h2><div id="detail-body"></div><p id="detail-hint" class="muted"></p><div class="detail-choices"><button id="choose-buy">Pilih untuk dibeli</button><button id="choose-reserve" class="secondary">Pilih untuk dicadangkan</button><button id="choose-noble">Pilih bangsawan ini</button></div><p class="muted">Pilihan baru dijalankan setelah kamu menekan tombol konfirmasi di meja.</p></dialog>
+</body></html>

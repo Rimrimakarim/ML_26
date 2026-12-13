@@ -1,0 +1,16 @@
+{
+  "cards_matched": 90,
+  "nobles_matched": 10,
+  "physical_photo_audit": false,
+  "method": "numeric set equality; independently maintained public digital transcriptions",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/cestpasphoto/alpha-zero-general/master/splendor/SplendorLogic.py",
+      "sha256": "194fd59d9442f1e62daed839ef7f60c7d6a169bfdeac5014e2679c75bbc1d43a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/anicolao/splendor/main/data/verified_card_properties.csv",
+      "sha256": "3e7025f64c7788a8021688099048aa4d21198a28286f3b227aa16fc805057f5b"
+    }
+  ]
+}

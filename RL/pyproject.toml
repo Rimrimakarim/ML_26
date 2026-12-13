@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "splendor-rl-arena"
+version = "0.1.0"
+description = "Four-player Splendor engine and reproducible masked Double DQN experiments"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2,<3", "torch>=2.4,<3", "fastapi>=0.115,<1", "uvicorn>=0.30,<1", "websockets>=14,<17", "httpx>=0.28,<1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "matplotlib>=3.9,<4"]
+
+[tool.setuptools.packages.find]
+include = ["game_engine*", "environment*", "agents*", "rl*", "experiments*", "backend*", "data", "frontend"]
+
+[tool.setuptools.package-data]
+data = ["*.json"]
+frontend = ["*.html", "*.js", "*.css"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

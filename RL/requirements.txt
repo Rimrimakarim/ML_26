@@ -1,0 +1,9 @@
+# Versions verified using the user's existing conda environment: collage.
+numpy==2.4.6
+torch==2.14.0
+pytest==9.1.1
+fastapi==0.162.0
+uvicorn==0.54.0
+httpx==0.28.1
+matplotlib==3.11.1
+websockets==16.0
